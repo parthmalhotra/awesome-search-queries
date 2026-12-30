@@ -3186,9 +3186,9 @@
   engines:
     - platform: shodan
       queries:
-        - http.title:"sugar setup wizard"
-        - http.title:"sugarcrm"
         - http.html:"sugarcrm inc. all rights reserved"
+        - http.title:"sugarcrm"
+        - http.title:"sugar setup wizard"
     - platform: google
       queries:
         - intitle:"sugarcrm"
@@ -3196,9 +3196,9 @@
         - intext:"sugarcrm inc. all rights reserved"
     - platform: fofa
       queries:
-        - title="sugarcrm"
         - body="sugarcrm inc. all rights reserved"
         - title="sugar setup wizard"
+        - title="sugarcrm"
 
 - name: redash
   vendor: redash
@@ -3308,8 +3308,8 @@
   engines:
     - platform: shodan
       queries:
-        - http.favicon.hash:"1701804003"
         - http.title:"servicenow"
+        - http.favicon.hash:"1701804003"
     - platform: google
       queries:
         - intitle:"ServiceNow"
@@ -3767,9 +3767,9 @@
         - cpe:"cpe:2.3:o:contec:solarview_compact_firmware"
     - platform: fofa
       queries:
-        - body="solarview compact" && title="top"
-        - icon_hash="-244067125"
         - body="solarview compact"
+        - icon_hash="-244067125"
+        - body="solarview compact" && title="top"
 
 - name: skysa_app_bar_integration_plugin
   vendor: skysa
@@ -3851,11 +3851,11 @@
   engines:
     - platform: shodan
       queries:
-        - http.title:"superset"
         - http.html:"superset"
+        - http.title:"superset"
+        - http.favicon.hash:"1582430156"
         - product:"apache superset"
         - http.html:"apache superset"
-        - http.favicon.hash:"1582430156"
     - platform: fofa
       queries:
         - app="apache-superset" || title="superset"
@@ -4173,9 +4173,9 @@
         - http.title:"nagios xi"
     - platform: fofa
       queries:
-        - icon_hash="1460499495"
         - title="nagios xi"
         - app="nagios-xi"
+        - icon_hash="1460499495"
     - platform: google
       queries:
         - intitle:"nagios xi"
@@ -4265,10 +4265,10 @@
   engines:
     - platform: shodan
       queries:
+        - cpe:"cpe:2.3:o:fortinet:fortios"
+        - http.html:"/remote/login" "xxxxxxxx"
         - http.favicon.hash:"945408572"
         - port:10443 http.favicon.hash:945408572
-        - http.html:"/remote/login" "xxxxxxxx"
-        - cpe:"cpe:2.3:o:fortinet:fortios"
     - platform: fofa
       queries:
         - icon_hash="945408572"
@@ -5297,11 +5297,11 @@
     - platform: shodan
       queries:
         - http.component:"craft cms"
-        - cpe:"cpe:2.3:a:craftcms:craft_cms"
         - 'x-powered-by: craft cms'
         - http.html:"craft cms"
         - http.favicon.hash:"-47932290"
         - http.html:"craftcms"
+        - cpe:"cpe:2.3:a:craftcms:craft_cms"
     - platform: publicwww
       queries:
         - craftcms
@@ -6868,10 +6868,10 @@
         - http.title:"papercut login"
     - platform: fofa
       queries:
-        - body='content="papercut'
-        - title="papercut login"
-        - icon_hash="-1142586156"
         - body="content=\"papercut\""
+        - body='content="papercut'
+        - icon_hash="-1142586156"
+        - title="papercut login"
     - platform: google
       queries:
         - intitle:"papercut login"
@@ -13012,11 +13012,11 @@
   engines:
     - platform: shodan
       queries:
-        - http.favicon.hash:"81586312"
         - product:"jenkins"
         - x-jenkins
-        - cpe:"cpe:2.3:a:jenkins:jenkins"
         - http.title:"jenkins"
+        - http.favicon.hash:"81586312"
+        - cpe:"cpe:2.3:a:jenkins:jenkins"
     - platform: fofa
       queries:
         - icon_hash="81586312"
@@ -13151,9 +13151,9 @@
         - app="zabbix-监控系统"
     - platform: shodan
       queries:
+        - http.title:"zabbix-server"
         - cpe:"cpe:2.3:a:zabbix:zabbix"
         - http.favicon.hash:"892542951"
-        - http.title:"zabbix-server"
     - platform: google
       queries:
         - intitle:"zabbix-server"
@@ -13178,9 +13178,9 @@
   engines:
     - platform: fofa
       queries:
-        - title="phpmyadmin"
         - body="server_databases.php"
         - body="pma_servername" && body="4.8.4"
+        - title="phpmyadmin"
         - body="phpmyadmin"
     - platform: hunter
       queries:
@@ -13535,9 +13535,9 @@
     - platform: fofa
       queries:
         - title="login to cacti"
+        - icon_hash="-1797138069"
         - title="cacti"
         - body="graph_view.php" html:"cacti"
-        - icon_hash="-1797138069"
     - platform: google
       queries:
         - intitle:"cacti"
@@ -13904,10 +13904,10 @@
   engines:
     - platform: fofa
       queries:
-        - icon_hash="97540678"
-        - body="/geoserver/"
         - app="geoserver"
+        - icon_hash="97540678"
         - title="geoserver"
+        - body="/geoserver/"
     - platform: shodan
       queries:
         - 'server: geohttpserver'
@@ -13986,8 +13986,8 @@
     - platform: shodan
       queries:
         - http.favicon.hash:"-1105083093"
-        - http.title:"keycloak"
         - http.html:"keycloak"
+        - http.title:"keycloak"
     - platform: fofa
       queries:
         - icon_hash="-1105083093"
@@ -14230,8 +14230,8 @@
   engines:
     - platform: shodan
       queries:
-        - http.favicon.hash:"106844876"
         - http.title:"revive adserver"
+        - http.favicon.hash:"106844876"
     - platform: fofa
       queries:
         - icon_hash="106844876"
@@ -14450,8 +14450,8 @@
         - http.html:"moosocial installation"
     - platform: fofa
       queries:
-        - icon_hash="702863115"
         - body="moosocial installation"
+        - icon_hash="702863115"
 
 - name: deep_castle_g2
   vendor: icewarp
@@ -14775,8 +14775,8 @@
   engines:
     - platform: fofa
       queries:
-        - icon_hash="475145467"
         - title="zimbra collaboration suite"
+        - icon_hash="475145467"
         - app="zimbra-邮件系统"
         - icon_hash="1624375939"
         - body="zimbra collaboration suite web client"
@@ -14907,11 +14907,11 @@
         - http.title:"| opnsense"
     - platform: fofa
       queries:
+        - title="| opnsense"
+        - server=="opnsense"
         - icon_hash="-1068289244"
         - title="opnsense"
-        - title="| opnsense"
         - icon_hash="-1148190371"
-        - server=="opnsense"
     - platform: google
       queries:
         - intitle:"opnsense"
@@ -15534,8 +15534,8 @@
         - title="teamcity"
     - platform: shodan
       queries:
-        - http.component:"teamcity"
         - http.title:"teamcity"
+        - http.component:"teamcity"
     - platform: google
       queries:
         - intitle:"teamcity"
@@ -15706,10 +15706,10 @@
         - http.title:"crushftp"
     - platform: fofa
       queries:
-        - title="crushftp"
-        - body="crushftp"
-        - title="crushftp webinterface"
         - icon_hash="-1022206565"
+        - title="crushftp webinterface"
+        - body="crushftp"
+        - title="crushftp"
     - platform: google
       queries:
         - intitle:"crushftp"
@@ -15966,8 +15966,8 @@
         - http.favicon.hash:"151132309"
     - platform: fofa
       queries:
-        - icon_hash="151132309"
         - title="cloudpanel"
+        - icon_hash="151132309"
     - platform: google
       queries:
         - intitle:"cloudpanel"
@@ -16497,14 +16497,14 @@
         - http.title:"gogs"
     - platform: fofa
       queries:
+        - title="gogs"
+        - title="sign in - gogs"
+        - title="installation - gogs"
+        - icon_hash="-449283196"
         - app="gogs"
         - 'set-cookie: i_like_gogs='
-        - title="gogs"
-        - icon_hash="1935513730"
-        - title="sign in - gogs"
-        - icon_hash="-449283196"
-        - title="installation - gogs"
         - icon_hash="917966895"
+        - icon_hash="1935513730"
 
 - name: cobbler
   vendor: cobblerd
@@ -16872,8 +16872,8 @@
         - http.favicon.hash:"-266008933"
     - platform: fofa
       queries:
-        - body="sap netweaver"
         - icon_hash="-266008933"
+        - body="sap netweaver"
         - title="sap netweaver"
     - platform: google
       queries:
@@ -16994,8 +16994,8 @@
   engines:
     - platform: shodan
       queries:
-        - http.favicon.hash:"-655683626"
         - http.title:"prtg"
+        - http.favicon.hash:"-655683626"
     - platform: fofa
       queries:
         - title="prtg"
@@ -17706,9 +17706,9 @@
         - http.title:"kubernetes web view"
     - platform: fofa
       queries:
-        - app="kubernetes-enterprise-manager"
         - title="kubernetes web view"
         - icon_hash="-847792508"
+        - app="kubernetes-enterprise-manager"
     - platform: google
       queries:
         - intitle:"kubernetes web view"
@@ -18566,8 +18566,8 @@
         - http.title:"errors - misp"
     - platform: fofa
       queries:
-        - title="users - misp"
         - title="errors - misp"
+        - title="users - misp"
         - icon_hash="-137577333"
     - platform: google
       queries:
@@ -19412,8 +19412,8 @@
     - platform: shodan
       queries:
         - http.html:"projectsend setup"
-        - http.html:"provided by projectsend"
         - http.html:"projectsend"
+        - http.html:"provided by projectsend"
     - platform: fofa
       queries:
         - body="projectsend setup"
@@ -22089,8 +22089,8 @@
         - http.favicon.hash:"-976853304"
     - platform: fofa
       queries:
-        - localai api
         - icon_hash="-976853304"
+        - localai api
 
 - name: anything-llm
   vendor: Mintplex Labs
@@ -23643,10 +23643,10 @@
     - platform: fofa
       queries:
         - body="micollab end user portal"
-        - body="mitel" html:"micollab"
-        - icon_hash="-1922044295"
         - '"micollab end user portal" && title=="redirecting..."'
         - body="mitel networks"
+        - icon_hash="-1922044295"
+        - body="mitel" html:"micollab"
 
 - name: footprints_service_core
   vendor: bmc
@@ -24363,12 +24363,12 @@
         - http.title:"n-central"
     - platform: fofa
       queries:
-        - title="n-central login"
-        - title="n-central"
-        - icon_hash="1519363246"
-        - icon_hash="1937353549"
         - title="n-central login redirect"
+        - icon_hash="1519363246"
         - 'set-cookie: ncentral_version='
+        - title="n-central"
+        - icon_hash="1937353549"
+        - title="n-central login"
     - platform: google
       queries:
         - intitle:"n-central"
@@ -26798,8 +26798,8 @@
         - http.title:"privatebin"
     - platform: fofa
       queries:
-        - icon_hash="1358855492"
         - title="privatebin"
+        - icon_hash="1358855492"
 
 - name: openhab_web_interface
   vendor: openhab
@@ -33882,11 +33882,11 @@
   engines:
     - platform: fofa
       queries:
-        - body="litellm"
         - title="litellm api - swagger ui"
-        - title="litellm api"
-        - icon_hash="539724359"
         - title="litellm"
+        - icon_hash="539724359"
+        - title="litellm api"
+        - body="litellm"
     - platform: shodan
       queries:
         - http.favicon.hash:"539724359"
